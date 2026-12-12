@@ -5,12 +5,12 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:**
-- **Student ID:**
-- **Section:**
+- **Name:Dia Clara Bakla**
+- **Student ID:0112620605**
+- **Section:F**
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
-- **Trimester:**
+- **Trimester:fall 26**
 - **Instructor:**
 
 ## About This Repository
